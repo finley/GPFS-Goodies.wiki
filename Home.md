@@ -6,7 +6,8 @@ New and Improved!
  
 Download
 
-* [http://snurl.com/gpfs_goodies_download](http://snurl.com/gpfs_goodies_download)
+* [Package Repository](http://snurl.com/gpfs_goodies_download)
+* [Yum Config Info](http://download.systemimager.org/download/)
 
 
 Videos
