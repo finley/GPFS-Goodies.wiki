@@ -6,12 +6,12 @@ New and Improved!
  
 Download
 
-    [http://snurl.com/gpfs_goodies_download](http://snurl.com/gpfs_goodies_download)
+* [http://snurl.com/gpfs_goodies_download](http://snurl.com/gpfs_goodies_download)
 
 
 Videos
 
-    [GPFS Goodies -- Hot Adding LUNs](http://youtu.be/NBMq8YvYjL4)
+* [GPFS Goodies -- Hot Adding LUNs](http://youtu.be/NBMq8YvYjL4)
 
 
 
