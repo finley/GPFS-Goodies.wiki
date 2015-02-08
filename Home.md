@@ -12,6 +12,7 @@ Download
 
 Videos
 
+* [GPFS Goodies -- A Brief Introduction](http://youtu.be/peRwN4ugBKw)
 * [GPFS Goodies -- Hot Adding LUNs](http://youtu.be/NBMq8YvYjL4)
 
 
