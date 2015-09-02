@@ -536,3 +536,10 @@ Example output from GPFS Goodies commands:
         
         -->  Try "--filesystem FSNAME"
         
+[Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository)
+
+Also see:
+* [GPFS Goodies](https://github.com/finley/GPFS-Goodies/wiki)
+* [HPC Goodies](https://github.com/finley/HPC-Goodies/wiki)
+* [Simple State Manager](https://github.com/finley/SSM)
+* [SystemImager](https://github.com/finley/SystemImager/wiki)
