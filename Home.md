@@ -9,6 +9,9 @@ Download
 * [Package Repository](http://snurl.com/gpfs_goodies_download)
 * [Yum Config Info](http://download.systemimager.org/download/)
 
+Visual HOWTOs
+
+* [The GPFS Multi-Cluster Routing HOWTO](https://github.com/finley/GPFS-Goodies/blob/master/doc/GPFS%20Multi-Cluster%20Routing%20HOWTO.pdf?raw=true)
 
 Videos
 
