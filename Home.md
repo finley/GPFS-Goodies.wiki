@@ -3,11 +3,12 @@ New and Improved!
     Now supports FlashStorage as well as SMClient compatible storage!
     (v20.8.4 and newer)
 
- 
+<!-- 
 Download
 
 * [Package Repository](http://snurl.com/gpfs_goodies_download)
 * [Yum Config Info](http://download.systemimager.org/download/)
+-->
 
 Visual HOWTOs
 
@@ -538,8 +539,10 @@ Example output from GPFS Goodies commands:
         
         
         -->  Try "--filesystem FSNAME"
-        
+
+<!--        
 [Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository)
+-->
 
 Also see:
 * [GPFS Goodies](https://github.com/finley/GPFS-Goodies/wiki)
